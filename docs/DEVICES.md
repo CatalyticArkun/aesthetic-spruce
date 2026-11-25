@@ -14,6 +14,7 @@ loader has changed in a way the generator does not understand.
 | 4.5.3 | MagicX Zero 28, MagicX Zero 40 |
 | 4.5.5 | MagicX XU Mini M |
 | 4.6.1 (nightly 20261109) | TrimUI Smart Pro S, MagicX Zero 40 (oakMOSS), TrimUI Brick on oakMOSS |
+| 4.6.1 (Development 20261118, nightly 20261119) | TrimUI Smart Pro S, MagicX Zero 40 (oakMOSS) |
 
 The XU Mini M run was the thorough one: on 4.5.5 it built 71 themes covering every option value
 and all 34 built-in presets, and each generated theme was checked on the device for correct
@@ -23,6 +24,11 @@ The 4.6.1 runs (2026-11-08) installed the test build, built and applied a theme 
 the main menu on screen (5 tiles on the 16:9 Smart Pro S, SPRUCE's 2x3 grid of six on the Zero 40,
 4 tiles on the Brick) and restored the stock theme; on the Zero 40 and the oakMOSS Brick a person
 also pressed A, B, X and Y in the app and each acted as labelled.
+
+The 2026-11-18 runs checked the 1.4.0 changes: on the Smart Pro S (a Development build) the applied
+theme's own context buttons in the bottom bar; on the Zero 40 (nightly 20261119) the colour labels,
+the portrait Home Screen Layout preview, the context buttons and the Apps list at SPRUCE's text sizes.
+The 3DS, Gamate and PC-FX tiles were generated in host builds but not seen on a device.
 
 ## Expected to work, not yet run
 
