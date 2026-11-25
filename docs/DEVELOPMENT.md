@@ -154,8 +154,8 @@ with one glyph each, `overrides` for engines and ports, `apps` for app icons, `n
 Letter style. `@handheld`, `@console` and `@tv` are drawn procedurally in `icon_renderer.lua`; every
 other name is a PNG under `assets/icons/png/lucide/{glyph,ui}/`. Unknown ids get the controller.
 The system tiles rendered are SPRUCE's icon list (`skin_spec.lua`) plus
-`icon_renderer.EXTRA_SYSTEM_ICONS`, systems SPRUCE ships no art for (empty since 4.5, which added
-art for COCO, J2ME and PC-98), at the common tile size; `EXTRA_APP_ICONS` does the same for apps
+`icon_renderer.EXTRA_SYSTEM_ICONS`, systems SPRUCE ships no art for (PC-FX since the Development
+commit 54fbd0c69; COCO, J2ME and PC-98 left it when 4.5 added their art), at the common tile size; `EXTRA_APP_ICONS` does the same for apps
 (ours and Songo#5). Ids are the basename of
 the `icon` field in `Emu/<SYS>/config.json` or `App/<name>/config.json`.
 
@@ -169,7 +169,7 @@ normalisation, but writes the foreground colour on every pixel and puts the ramp
 channel instead, so the tile is one colour over whatever PyUI draws behind it (and transparent
 pixels carry the foreground too, or scaling would fringe them).
 Unselected tiles use SPRUCE's grey art at `ART_DIM` contrast, selected tiles its colour
-art at full contrast. Systems without SPRUCE art (COCO, J2ME, PC-98) fall back to glyph tiles.
+art at full contrast. Systems without SPRUCE art (PC-FX) fall back to glyph tiles.
 
 Composition rules learned from PyUI (`views/grid_view.py`, photos on device):
 

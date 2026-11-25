@@ -19,8 +19,8 @@ local iconRenderer = {}
 -- (cheevos left this list once SPRUCE shipped its own tile)
 iconRenderer.EXTRA_APP_ICONS = { "aestheticspruce", "songo" }
 -- Systems SPRUCE ships no icon for (keyed by the Emu config.json icon name); sized like the others.
--- Empty since SPRUCE 4.5 (coco, j2me, pc98 gained art); kept for the next system that ships without any.
-iconRenderer.EXTRA_SYSTEM_ICONS = {}
+-- PC-FX (spruceOS Development 54fbd0c69) has none yet; drop it here once SPRUCE draws one.
+iconRenderer.EXTRA_SYSTEM_ICONS = { "pcfx" }
 
 -- Glyphs come from the Lucide glyph set; a few names only exist in the smaller UI set
 local function glyphPath(name)
