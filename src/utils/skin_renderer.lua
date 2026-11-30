@@ -93,7 +93,8 @@ local function buttonImage(label, w, h, color)
 			local _, _, _, a = data:getPixel(ix, iy)
 			ink = a
 		end
-		return color[1], color[2], color[3], shape * (1 - ink)
+		local a = shape * (1 - ink)
+		return color[1] * a, color[2] * a, color[3] * a, a -- premultiplied, as encodeCanvas expects
 	end)
 	return out
 end
@@ -180,9 +181,10 @@ local function drawAsset(name, spec, w, h, scale)
 			return false, err
 		end
 		if spec.alpha and spec.alpha < 1 then
-			-- drawImageOnCanvas draws opaque; re-apply the requested alpha with a second pass
+			-- drawImageOnCanvas draws opaque; re-apply the requested alpha with a second pass, scaling
+			-- the colour too so the canvas stays premultiplied (alpha alone came out colour/alpha)
 			love.graphics.setBlendMode("multiply", "premultiplied")
-			love.graphics.setColor(1, 1, 1, spec.alpha)
+			love.graphics.setColor(spec.alpha, spec.alpha, spec.alpha, spec.alpha)
 			love.graphics.rectangle("fill", 0, 0, w, h)
 			love.graphics.setBlendMode("alpha")
 		end
