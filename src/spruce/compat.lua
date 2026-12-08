@@ -17,8 +17,9 @@ compat.TESTED_VERSIONS = { "4.3.6", "4.4.0", "4.4.3", "4.5.3", "4.6.1" }
 -- screensaver.widgets, 4.4.3 the optional ic-cheevos-mark, 4.5 the three bluetooth status icons
 -- and 4.5.7 an optional shutdown image (all fall back to a PyUI or stock-theme default when a
 -- theme omits them). The 4.6.1 nightly of 2026-11-18 adds the optional hint.contextbuttons with its
--- context-* buttons; older PyUI ignores both.
-compat.SUPPORTED_FAMILIES = { "4.3", "4.4", "4.5", "4.6" }
+-- context-* buttons; older PyUI ignores both. 4.7.0 adds only opt-in theme keys (options/manifest.json,
+-- loadingScreens, bg-keyboard-entry, hint font/size/colour) and keeps a theme's recentsEnabled on rescale.
+compat.SUPPORTED_FAMILIES = { "4.3", "4.4", "4.5", "4.6", "4.7" }
 
 local PYUI_THEME_LOADER = "/mnt/SDCARD/App/PyUI/main-ui/themes/theme.py"
 -- Strings the loader must still contain for the generated layout to be understood

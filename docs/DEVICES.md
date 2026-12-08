@@ -1,7 +1,7 @@
 # Devices
 
-Aesthetic Spruce targets **aarch64 spruceOS 4.3.x, 4.4.x, 4.5.x and 4.6.x**, tracked to 4.6.0 stable /
-4.6.1 nightly. The app warns once at start if the card runs anything else, or if PyUI's theme
+Aesthetic Spruce targets **aarch64 spruceOS 4.3.x to 4.7.x**, tracked to 4.7.0 stable /
+4.7.1 Development. The app warns once at start if the card runs anything else, or if PyUI's theme
 loader has changed in a way the generator does not understand.
 
 ## Verified on hardware
@@ -28,7 +28,9 @@ also pressed A, B, X and Y in the app and each acted as labelled.
 The 2026-11-18 runs checked the 1.4.0 changes: on the Smart Pro S (a Development build) the applied
 theme's own context buttons in the bottom bar; on the Zero 40 (nightly 20261119) the colour labels,
 the portrait Home Screen Layout preview, the context buttons and the Apps list at SPRUCE's text sizes.
-The 3DS, Gamate and PC-FX tiles were generated in host builds but not seen on a device.
+The 3DS, Gamate, PC-FX and PC-88 tiles were generated in host builds but not seen on a device.
+4.7 was added after diffing PyUI's theme code from 4.6.0 to 4.7.0 and host builds against
+Development b5ea68e91; no 4.7 card has run the app yet.
 
 ## Expected to work, not yet run
 

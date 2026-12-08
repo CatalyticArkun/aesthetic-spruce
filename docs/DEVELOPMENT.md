@@ -133,7 +133,8 @@ fbneo, fake08, vic20, coco, j2me and pc98 and resized the saturn, atomiswave and
 6861c2b56, 4.5.7, added the 720x540 set, loopy and the cheevos and zitch app tiles, deleted 34 assets
 nothing read, and dropped the 480x800 and 720x480 icon sets that duplicated `icons/`; 4.6.0 and the 4.6.1 nightly left
 SPRUCE as it was until Development b43e8baf9, 2026-11-18, added the 3DS and Gamate system art and the seven
-`context-*` hint buttons), generated from
+`context-*` hint buttons; Development 155b8cd23, 4.7.1, added PC-88 art and 8cac67b6b widened the
+720x720 `app_loading_*` frames), generated from
 spruce's SPRUCE theme by `utils/generate_skin_spec.py` (regenerate when spruce changes SPRUCE).
 Exceptions: `background` is always the full screen (PyUI's patcher rule; SPRUCE's own 1280x720 file
 is 960x720), `icon-A-54`/`icon-B-54` are compact buttons (SPRUCE ships transparent 640x54 strips).
@@ -310,7 +311,7 @@ theoradec, mpg123, modplug; all taken from the spruce release tree, see `lib/fal
 Fleet glibc floor for spruce's own binaries is 2.29; measured devices run 2.33 (TrimUI) and 2.38
 (Flip, Miniloong).
 
-`src/spruce/compat.lua`: `SUPPORTED_FAMILIES` (4.3 to 4.6) and `TESTED_VERSIONS`; it also probes
+`src/spruce/compat.lua`: `SUPPORTED_FAMILIES` (4.3 to 4.7) and `TESTED_VERSIONS`; it also probes
 `App/PyUI/main-ui/themes/theme.py` for the asset and layout names the generator depends on. Add a
 family only after `git diff --ignore-cr-at-eol <last supported tag> <new tag> --
 App/PyUI/main-ui/themes/theme.py App/PyUI/main-ui/themes/theme_patcher.py` shows no layout change
