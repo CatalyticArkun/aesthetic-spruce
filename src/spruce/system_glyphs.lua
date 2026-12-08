@@ -28,7 +28,7 @@ glyphs.families = {
 		"atari", "5200", "7800", "jaguar", "col", "itv", "ody", "fairchild", "vectrex", "loopy",
 	},
 	arcade = { "arcade", "mame", "fbneo", "cps1", "cps2", "cps3", "naomi", "atomiswave" },
-	computer = { "amiga", "c64", "vic20", "cpc", "msx", "x68000", "zxs", "atarist", "atari800", "dos", "coco", "pc98" },
+	computer = { "amiga", "c64", "vic20", "cpc", "msx", "x68000", "zxs", "atarist", "atari800", "dos", "coco", "pc88", "pc98" },
 }
 
 -- engines, ports and oddballs that are not a device
@@ -65,7 +65,7 @@ glyphs.names = {
 	mame = "MAME", md = "Genesis", megaduck = "Mega Duck", ["mkxp-z"] = "MKXP-Z", ms = "Master System",
 	msu1 = "MSU-1", msumd = "MSU-MD", msx = "MSX", n64 = "Nintendo 64", naomi = "Naomi", nds = "Nintendo DS",
 	neocd = "Neo Geo CD", neogeo = "Neo Geo", ngpc = "Neo Geo Pocket Color", ngp = "Neo Geo Pocket",
-	ody = "Odyssey 2", openbor = "OpenBOR", pc98 = "PC-98", pcecd = "PC Engine CD", pce = "PC Engine", pcfx = "PC-FX",
+	ody = "Odyssey 2", openbor = "OpenBOR", pc88 = "PC-88", pc98 = "PC-98", pcecd = "PC Engine CD", pce = "PC Engine", pcfx = "PC-FX",
 	pico = "PICO-8", poke = "Pokemon Mini", ports = "Ports", ps = "PlayStation", psp = "PSP", quake = "Quake",
 	satella = "Satellaview", saturn = "Saturn", scummvm = "ScummVM", segacd = "Sega CD", segasgone = "SG-1000",
 	sfc = "Super Nintendo", sgb = "Super Game Boy", sgfx = "SuperGrafx", sufami = "Sufami Turbo",
